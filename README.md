@@ -1,6 +1,4 @@
 # **ASDF Python**
-Website: https://acrobite.in/asdf/
-Guide: https://acrobite.in/asdf/guide/
 
 A complete, high-performance Python implementation of the Acrobite Structured Data File (ASDF) system. Fully compatible with PHP ASDF files.
 
